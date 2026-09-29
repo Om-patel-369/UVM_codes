@@ -7,7 +7,7 @@ txn tx,rtx;
   `uvm_object_utils(seq_c)
 
 function new(string name ="seq");
-super.new("seq");
+  super.new(name);
 endfunction
 
 task body();
